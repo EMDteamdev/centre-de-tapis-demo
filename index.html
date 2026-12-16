@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Centre de Tapis &amp; Décoration — Couvre-plancher à Shawinigan et Trois-Rivières depuis 1972</title>
-<meta name="description" content="Bois franc, céramique, pierre naturelle, vinyle, tapis et liège. Le plus grand choix de couvre-plancher en Mauricie, à Shawinigan et à Cap-de-la-Madeleine, depuis 1972.">
+<title>Centre de Tapis &amp; Décoration — Couvre-plancher à Shawinigan depuis 1972</title>
+<meta name="description" content="Bois franc, céramique, pierre naturelle, vinyle, tapis et liège. Le plus grand choix de couvre-plancher en Mauricie, à Shawinigan, depuis 1972.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0e0d0c">
 <link rel="canonical" href="https://www.centredetapis.com/">
@@ -29,9 +29,8 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://www.centredetapis.com/#org","name":"Centre de Tapis et Décoration","url":"https://www.centredetapis.com/","logo":"https://www.centredetapis.com/img/logo-ctd.png","foundingDate":"1972","founders":[{"@type":"Person","name":"Eddy Genest"},{"@type":"Person","name":"Leila Genest"}],"sameAs":["https://www.facebook.com/centredetapisetdecoration"]},
 {"@type":"HomeGoodsStore","@id":"https://www.centredetapis.com/#shawinigan","name":"Centre de Tapis et Décoration — Shawinigan","parentOrganization":{"@id":"https://www.centredetapis.com/#org"},"image":"https://www.centredetapis.com/img/logo-ctd.png","telephone":"+1-819-539-2241","faxNumber":"+1-819-539-8717","address":{"@type":"PostalAddress","streetAddress":"962, rue Frigon","addressLocality":"Shawinigan","addressRegion":"QC","postalCode":"G9N 3Y7","addressCountry":"CA"},"geo":{"@type":"GeoCoordinates","latitude":46.5571448,"longitude":-72.7393964},"areaServed":["Shawinigan","Grand-Mère","Saint-Tite","La Tuque","Mauricie"],"hasMap":"https://www.google.com/maps/search/?api=1&query=962+rue+Frigon+Shawinigan+QC"},
-{"@type":"HomeGoodsStore","@id":"https://www.centredetapis.com/#cap","name":"Centre de Tapis et Décoration — Cap-de-la-Madeleine","parentOrganization":{"@id":"https://www.centredetapis.com/#org"},"image":"https://www.centredetapis.com/img/logo-ctd.png","telephone":"+1-819-370-2027","address":{"@type":"PostalAddress","streetAddress":"1138, boulevard Thibeau","addressLocality":"Trois-Rivières","addressRegion":"QC","postalCode":"G8T 7B4","addressCountry":"CA"},"geo":{"@type":"GeoCoordinates","latitude":46.3950764,"longitude":-72.5613648},"areaServed":["Trois-Rivières","Cap-de-la-Madeleine","Bécancour","Mauricie"],"hasMap":"https://www.google.com/maps/search/?api=1&query=1138+boulevard+Thibeau+Trois-Rivieres+QC"},
 {"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Où sont situées vos salles d’exposition?","acceptedAnswer":{"@type":"Answer","text":"Au 962, rue Frigon à Shawinigan (819 539-2241) et au 1138, boulevard Thibeau à Cap-de-la-Madeleine, Trois-Rivières (819 370-2027)."}},
+{"@type":"Question","name":"Où est située votre salle d’exposition?","acceptedAnswer":{"@type":"Answer","text":"Au 962, rue Frigon à Shawinigan (819 539-2241)."}},
 {"@type":"Question","name":"Quels types de couvre-plancher offrez-vous?","acceptedAnswer":{"@type":"Answer","text":"Bois franc, céramique et pierre naturelle, tapis, vinyle, stratifié et liège, ainsi que le système Schluter pour les douches et les câbles chauffants Flextherm et ComfortZone."}},
 {"@type":"Question","name":"Depuis quand existe le Centre de Tapis et Décoration?","acceptedAnswer":{"@type":"Answer","text":"Depuis 1972. Eddy Genest et son épouse Leila ont ouvert le commerce dans le sous-sol de leur résidence avant de s’installer rue Viger, puis rue Frigon à Shawinigan."}},
 {"@type":"Question","name":"Offrez-vous de la céramique pour les murs?","acceptedAnswer":{"@type":"Answer","text":"Oui. La céramique et la pierre se choisissent pour le sol comme pour le mur : dosseret de cuisine, murs de salle de bain, douche et tour de foyer."}},
@@ -205,6 +204,8 @@ section{position:relative}
 .st address{font-style:normal;color:var(--ink2);margin-top:16px}
 .st .tel{display:block;font-weight:300;font-size:clamp(26px,2.4vw,36px);letter-spacing:-.02em;margin-top:22px}
 .st .acts{display:flex;gap:26px;margin-top:22px}
+.stores{grid-template-columns:1fr}
+@media(min-width:901px){.st{display:grid;grid-template-columns:1.2fr 1fr auto;column-gap:clamp(24px,4vw,72px);align-items:end}.st .lbl{grid-column:1/-1}.st address,.st .tel{margin-top:0}.st .acts{grid-column:3}.st .tel{grid-column:3;grid-row:2}.st address{grid-column:2;grid-row:2}}
 
 .faq-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,4vw,72px);border-top:1px solid var(--line);padding-top:clamp(40px,5vw,70px)}
 .faq-grid h2{font-size:clamp(40px,4.6vw,76px)}
@@ -509,12 +510,12 @@ footer{background:var(--dark);color:#efe9df;padding-top:clamp(70px,9vw,130px)}
 
 /* ===== Fond : lueurs blanches douces + grain fin sur le noir ===== */
 body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .055 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
-#pieces,#murs,#inspirations,#histoire,#succursales,#faq,#visite{background-color:transparent}
+#pieces,#murs,#inspirations,#histoire,#magasin,#faq,#visite{background-color:transparent}
 #pieces{background-image:radial-gradient(70% 55% at 50% 0%,rgba(255,255,255,.085),transparent 70%)}
 #murs{background-image:radial-gradient(55% 60% at 0% 45%,rgba(255,255,255,.06),transparent 70%)}
 #inspirations{background-image:radial-gradient(55% 70% at 100% 40%,rgba(255,255,255,.065),transparent 70%)}
 #histoire{background-image:radial-gradient(60% 60% at 12% 20%,rgba(255,255,255,.07),transparent 70%)}
-#succursales{background-image:radial-gradient(55% 55% at 92% 55%,rgba(255,255,255,.055),transparent 70%)}
+#magasin{background-image:radial-gradient(55% 55% at 92% 55%,rgba(255,255,255,.055),transparent 70%)}
 #visite{background-image:radial-gradient(75% 50% at 50% 0%,rgba(255,255,255,.08),transparent 70%)}
 
 
@@ -696,7 +697,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
       <a href="#services">Services</a>
       <a href="#marques">Marques</a>
       <a href="#histoire">Histoire</a>
-      <a href="#succursales">Nous trouver</a>
+      <a href="#magasin">Nous trouver</a>
       <a href="#faq">FAQ</a>
     </nav>
     <a href="#visite" class="bt">Planifier une visite</a>
@@ -708,7 +709,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   <a class="l" href="#pieces">Votre pièce</a>
   <a class="l" href="#marques">Marques</a>
   <a class="l" href="#histoire">Histoire</a>
-  <a class="l" href="#succursales">Nous trouver</a>
+  <a class="l" href="#magasin">Nous trouver</a>
   <a class="l" href="#faq">FAQ</a>
   <a class="bt" href="#visite">Planifier une visite</a>
 </div>
@@ -720,8 +721,8 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   <div class="vids" id="vids" aria-hidden="true"><video muted playsinline preload="auto" poster="vid/c0.jpg" class="on"></video><video muted playsinline preload="none"></video></div>
   <div class="scn-shade" aria-hidden="true"></div>
   <div class="ch ch-intro on">
-    <p class="gold">Fondé en 1972 · Shawinigan · Cap-de-la-Madeleine</p>
-    <h1 class="ti"><span class="ti-frame" aria-hidden="true"></span><span>Les vrais spécialistes</span><span>du couvre‑plancher</span><span class="sr"> à Shawinigan et Trois-Rivières depuis 1972</span></h1>
+    <p class="gold">Fondé en 1972 · Shawinigan</p>
+    <h1 class="ti"><span class="ti-frame" aria-hidden="true"></span><span>Les vrais spécialistes</span><span>du couvre‑plancher</span><span class="sr"> à Shawinigan depuis 1972</span></h1>
     <p class="ti-lead">Le plus grand choix de couvre-plancher en Mauricie.</p>
     <div class="ti-acts"><a href="#visite" class="bt light">Planifier une visite <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 7h11M8 3l4 4-4 4"/></svg></a><a href="tel:+18195392241" class="lk">819 539-2241</a></div>
   </div>
@@ -792,30 +793,23 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
     <li><span class="y">1972</span><h3>Le sous-sol familial</h3><p>Eddy Genest et son épouse Leila ouvrent un commerce de couvre-plancher dans le sous-sol de leur résidence.</p></li>
     <li><span class="y">Un an plus tard</span><h3>La rue Viger</h3><p>La clientèle grandit. Le couple déménage et ajoute tapis, prélart et tuile de céramique.</p></li>
     <li><span class="y">Ensuite</span><h3>La rue Frigon</h3><p>Achat de la bâtisse de Shawinigan où le commerce exerce encore aujourd’hui, puis agrandissement.</p></li>
-    <li><span class="y">Aujourd’hui</span><h3>Deux succursales</h3><p>Une deuxième salle d’exposition à Trois-Rivières et le plus grand choix de couvre-plancher en Mauricie.</p></li>
+    <li><span class="y">Aujourd’hui</span><h3>La salle d’exposition</h3><p>Toujours rue Frigon, avec le plus grand choix de couvre-plancher en Mauricie.</p></li>
   </ol>
 </section>
 
-<section class="sp g" id="succursales">
+<section class="sp g" id="magasin">
   <div class="svc-head" style="margin-bottom:0">
     <h2 class="big rv">Où nous trouver</h2>
     <p class="rv">Apportez vos mesures et quelques photos de la pièce. On sort les bons échantillons.</p>
   </div>
-  <div class="map-wrap rv"><div id="map" role="region" aria-label="Carte des deux succursales"></div><div class="map-note">Shawinigan ↔ Cap-de-la-Madeleine</div></div>
+  <div class="map-wrap rv"><div id="map" role="region" aria-label="Carte du magasin de Shawinigan"></div></div>
   <div class="stores">
     <div class="st rv" data-store="0">
-      <p class="lbl">Siège social</p>
+      <p class="lbl">Salle d’exposition</p>
       <h3 style="margin-top:10px">Shawinigan</h3>
       <address>962, rue Frigon<br>Shawinigan (Québec) G9N 3Y7</address>
       <a class="tel" href="tel:+18195392241">819 539-2241</a>
       <div class="acts"><a class="lk" href="https://www.google.com/maps/search/?api=1&query=962+rue+Frigon+Shawinigan+QC" target="_blank" rel="noopener">Itinéraire <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 7h11M8 3l4 4-4 4"/></svg></a><a class="lk" href="tel:+18195392241">Appeler</a></div>
-    </div>
-    <div class="st rv" data-store="1">
-      <p class="lbl">Trois-Rivières</p>
-      <h3 style="margin-top:10px">Cap-de-la-Madeleine</h3>
-      <address>1138, boulevard Thibeau<br>Trois-Rivières (Québec) G8T 7B4</address>
-      <a class="tel" href="tel:+18193702027">819 370-2027</a>
-      <div class="acts"><a class="lk" href="https://www.google.com/maps/search/?api=1&query=1138+boulevard+Thibeau+Trois-Rivieres+QC" target="_blank" rel="noopener">Itinéraire <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 7h11M8 3l4 4-4 4"/></svg></a><a class="lk" href="tel:+18193702027">Appeler</a></div>
     </div>
   </div>
 </section>
@@ -824,7 +818,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   <div class="faq-grid">
     <h2 class="big rv">Questions fréquentes</h2>
     <div class="faq rv">
-      <details open><summary>Où sont situées vos salles d’exposition?</summary><p>Au 962, rue Frigon à Shawinigan (819 539-2241) et au 1138, boulevard Thibeau à Cap-de-la-Madeleine, Trois-Rivières (819 370-2027).</p></details>
+      <details open><summary>Où est située votre salle d’exposition?</summary><p>Au 962, rue Frigon à Shawinigan (819 539-2241).</p></details>
       <details><summary>Quels types de couvre-plancher offrez-vous?</summary><p>Bois franc, céramique et pierre naturelle, tapis, vinyle, stratifié et liège, ainsi que le système Schluter pour les douches et les câbles chauffants Flextherm et ComfortZone.</p></details>
       <details><summary>Depuis quand existe le Centre de Tapis et Décoration?</summary><p>Depuis 1972. Eddy Genest et son épouse Leila ont ouvert le commerce dans le sous-sol de leur résidence avant de s’installer rue Viger, puis rue Frigon à Shawinigan.</p></details>
       <details><summary>Offrez-vous de la céramique pour les murs?</summary><p>Oui. La céramique et la pierre se choisissent pour le sol comme pour le mur : dosseret de cuisine, murs de salle de bain, douche et tour de foyer.</p></details>
@@ -848,7 +842,6 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
           <dl>
             <div><dt>Produit</dt><dd data-r="prod">—</dd></div>
             <div><dt>Pièce</dt><dd data-r="room">—</dd></div>
-            <div><dt>Succursale</dt><dd data-r="store">—</dd></div>
             <div><dt>Échéancier</dt><dd data-r="when">—</dd></div>
           </dl>
         </div>
@@ -869,8 +862,6 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
         <div class="pane" data-p="1">
           <p class="q" id="qRoom">Quelle pièce?</p>
           <div class="tiles t-room" id="tRoom"></div>
-          <p class="q" style="margin-top:30px">Quelle succursale?</p>
-          <div class="tiles t-store" id="tStore"></div>
           <div class="nav-row"><button type="button" class="back" data-go="0">← Retour</button><button type="button" class="bt" data-go="2" id="toStep3">Continuer <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 7h11M8 3l4 4-4 4"/></svg></button></div>
         </div>
         <div class="pane" data-p="2">
@@ -902,7 +893,6 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   <img class="flogo" src="img/logo-ctd.png" alt="Centre de Tapis &amp; Décoration, fondé en 1972" width="566" height="330" loading="lazy">
   <div class="fr">
     <span>962, rue Frigon, Shawinigan · 819 539-2241</span>
-    <span>1138, boul. Thibeau, Cap-de-la-Madeleine · 819 370-2027</span>
     <span>© 2026 · <a href="#" data-pv>Confidentialité</a> · <a href="#" id="ckr">Témoins</a></span>
   </div>
 </footer>
@@ -961,16 +951,14 @@ const scn=document.getElementById('top');
 /* Soumission par étapes */
 const PROD=[['Bois franc','img/pic8.jpg'],['Céramique et pierre','img/fb1.jpg'],['Tapis','img/fb6.jpg'],['Vinyle et stratifié','img/fb4.jpg'],['Douche et plancher chauffant','img/fb5.jpg'],['Liège','img/s7.jpg']];
 const ROOMS=['Cuisine','Salle de bain','Sous-sol','Salon et chambres','Entrée','Escaliers','Toute la maison','Autre'];
-const SHOPS=[['Shawinigan','962, rue Frigon'],['Cap-de-la-Madeleine','1138, boul. Thibeau']];
 const CK='<span class="ck2"><svg viewBox="0 0 12 12"><path d="M2 6.5l2.6 2.6L10 3.5"/></svg></span>';
 const WHEN=['Dès que possible','D’ici trois mois','Je magasine encore'];
 const PIMG={'Bois franc':'img/hd/pic8.jpg','Céramique et pierre':'img/fb1.jpg','Tapis':'img/fb6.jpg','Vinyle et stratifié':'img/fb4.jpg','Douche et plancher chauffant':'img/fb5.jpg','Liège':'img/s7.jpg','':'img/fb7.jpg'};
 document.getElementById('pvImgs').innerHTML=Object.entries(PIMG).map(([k,v])=>`<img src="${v}" alt="" loading="lazy" data-k="${k}"${k?'':' class="on"'}>`).join('');
-const st={prod:null,room:null,store:null,when:null,step:0};
+const st={prod:null,room:null,when:null,step:0};
 tProd.innerHTML=PROD.map(([n,i])=>`<button type="button" class="tile" data-k="prod" data-v="${n}"><img src="${i}" alt="" loading="lazy"><span>${n}</span>${CK}</button>`).join('');
 tRoom.innerHTML=ROOMS.map(n=>`<button type="button" class="tile" data-k="room" data-v="${n}">${n}${CK}</button>`).join('');
 tWhen.innerHTML=WHEN.map(n=>`<button type="button" class="tile" data-k="when" data-v="${n}">${n}${CK}</button>`).join('');
-tStore.innerHTML=SHOPS.map(([n,a])=>`<button type="button" class="tile" data-k="store" data-v="${n}"><b>${n}</b><small>${a}</small>${CK}</button>`).join('');
 const wiz=document.getElementById('wiz');
 function setVal(k,v){
   st[k]=v;
@@ -986,7 +974,7 @@ function go(n){
   document.getElementById('wizBar').style.width=((n+1)/3*100)+'%';
 }
 wiz.addEventListener('click',e=>{
-  const t=e.target.closest('.tile'); if(t){ setVal(t.dataset.k,t.dataset.v); if(t.dataset.k==='prod') setTimeout(()=>go(1),350); if(t.dataset.k==='store'&&st.room) setTimeout(()=>go(2),350); return; }
+  const t=e.target.closest('.tile'); if(t){ setVal(t.dataset.k,t.dataset.v); if(t.dataset.k==='prod') setTimeout(()=>go(1),350); if(t.dataset.k==='room'&&st.prod) setTimeout(()=>go(2),350); return; }
   const g=e.target.closest('[data-go]'); if(g){ go(+g.dataset.go); }
 });
 function prefill(prod,room,note){
@@ -1005,7 +993,7 @@ document.getElementById('form').addEventListener('submit',e=>{
   ['f1','f2'].forEach(id=>{const i=document.getElementById(id), bad=!i.value.trim(); i.style.borderColor=bad?'#c0643a':''; if(bad&&ok){i.focus();ok=false}});
   if(!ok) return;
   e.target.style.display='none'; wiz.querySelector('.wiz-steps').style.display='none';
-  document.getElementById('doneTxt').textContent=`${st.prod||'Projet'}${st.room?' · '+st.room:''}${st.when?' · '+st.when.toLowerCase():''} — succursale ${st.store||'Shawinigan'}. Un conseiller vous rappelle au ${document.getElementById('f2').value}.`;
+  document.getElementById('doneTxt').textContent=`${st.prod||'Projet'}${st.room?' · '+st.room:''}${st.when?' · '+st.when.toLowerCase():''}. Un conseiller vous rappelle au ${document.getElementById('f2').value}.`;
   const s=document.getElementById('sent'); s.classList.add('on'); s.focus();
 });
 
@@ -1030,8 +1018,8 @@ function sc(){
 }
 addEventListener('scroll',()=>requestAnimationFrame(sc),{passive:true}); sc();
 
-/* Carte des succursales (OpenStreetMap, sans clé) */
-const STORES=[{n:'Shawinigan',ll:[46.5571448,-72.7393964]},{n:'Cap-de-la-Madeleine',ll:[46.3950764,-72.5613648]}];
+/* Carte du magasin (OpenStreetMap, sans clé) */
+const STORES=[{n:'Shawinigan',ll:[46.5571448,-72.7393964]}];
 let map=null, pins=[];
 function initMap(){
   if(map||!window.L) return;
@@ -1041,7 +1029,7 @@ function initMap(){
     const ic=L.divIcon({className:'',html:`<div class="pin" data-pin="${i}"><b>${s.n}</b><i></i><s></s></div>`,iconSize:[0,0]});
     pins[i]=L.marker(s.ll,{icon:ic,keyboard:true,title:s.n}).addTo(map).on('click',()=>focusStore(i));
   });
-  map.fitBounds(L.latLngBounds(STORES.map(s=>s.ll)),{padding:[90,90]});
+  map.setView(STORES[0].ll,14);
 }
 function focusStore(i){
   document.querySelectorAll('.st').forEach((el,k)=>el.classList.toggle('on',k===i));
